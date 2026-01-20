@@ -1,0 +1,39 @@
+
+.BackGround{
+    background-color: black;
+    color: #a52a2a;
+    width: auto;
+    height: auto;
+}
+div h1 {
+    position: relative;
+    top: 80px;
+    left: auto;
+    
+}
+.kube{
+    background-color: brown;
+    width: 500px;
+    height: 400px;
+    position: relative;
+    left: 485px;
+    top: 200px
+}
+.Email{
+    position: relative;
+    left: 590px;
+    bottom: 80px;
+    width: 300px;
+    height: 20px;
+    font-size: medium;
+}
+.password{
+     position: relative;
+    left: 280px;
+    bottom: 20px;
+    width: 300px;
+    height: 20px;
+     font-size: medium;
+
+
+}
